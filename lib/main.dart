@@ -20,7 +20,9 @@ class SuperAIApp extends StatelessWidget {
     final _router = GoRouter(
       routes: [
         GoRoute(path: '/', builder: (context, state) => const WelcomeScreen()),
-        GoRoute(path: '/avatar', builder: (context, state) => const AvatarSelectionScreen()),
+        GoRoute(
+            path: '/avatar',
+            builder: (context, state) => const AvatarSelectionScreen()),
         // TODO: Add other routes for world map, lesson, etc.
       ],
     );

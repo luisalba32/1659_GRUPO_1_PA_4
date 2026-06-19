@@ -5,7 +5,8 @@ class UserProgress {
   List<String> completedLessons;
   String? avatarId;
 
-  UserProgress({required this.xp, required this.completedLessons, this.avatarId});
+  UserProgress(
+      {required this.xp, required this.completedLessons, this.avatarId});
 
   // Convert to Map for Hive storage
   Map<String, dynamic> toMap() => {
