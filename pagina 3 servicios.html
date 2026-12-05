@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DENTAFLEX - Servicios</title>
+  <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-container">
+      <a href="pagina 1 inicio.html" class="logo">
+        <img src="dentaflex_Mesa de trabajo 1.png" alt="Logo DENTAFLEX" class="logo-img">
+      </a>
+      <nav class="nav-menu">
+        <a href="pagina 1 inicio.html">Inicio</a>
+        <a href="pagina 2 nosotros.html">Nosotros</a>
+        <a href="pagina 3 servicios.html" class="active">Servicios</a>
+        <a href="pagina 4 consejos.html">Consejos</a>
+        <a href="pagina 5 preguntas.html">Preguntas Frecuentes</a>
+        <a href="pagina 6 citas.html" class="btn-agenda-nav">Agenda tu Cita</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-servicios-screen">
+    
+    <!-- VISTA 1: 5 DIVISIONES VERTICALES CON IMÁGENES -->
+    <div class="grid-servicios-pantalla" id="gridServicios">
+      
+      <!-- Columna 1: Endodoncia -->
+      <article class="columna-servicio-pantalla" data-servicio="endodoncia">
+        <img src="endodoncia-odontologia-ucam-dental.webp" alt="Endodoncia" class="columna-bg-img">
+        <div class="info-servicio-abajo">
+          <h3 class="titulo-servicio">ENDODONCIA</h3>
+          <svg viewBox="0 0 24 24" class="icono-flecha"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </div>
+      </article>
+
+      <!-- Columna 2: Rehabilitación Oral -->
+      <article class="columna-servicio-pantalla" data-servicio="rehabilitacion">
+        <img src="rehabiltacion oral.jpg" alt="Rehabilitación Oral" class="columna-bg-img">
+        <div class="info-servicio-abajo">
+          <h3 class="titulo-servicio">REHABILITACIÓN ORAL</h3>
+          <svg viewBox="0 0 24 24" class="icono-flecha"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </div>
+      </article>
+
+      <!-- Columna 3: Periodoncia -->
+      <article class="columna-servicio-pantalla" data-servicio="periodoncia">
+        <img src="periodoncia.jpg" alt="Periodoncia" class="columna-bg-img">
+        <div class="info-servicio-abajo">
+          <h3 class="titulo-servicio">PERIODONCIA</h3>
+          <svg viewBox="0 0 24 24" class="icono-flecha"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </div>
+      </article>
+
+      <!-- Columna 4: Implantes -->
+      <article class="columna-servicio-pantalla" data-servicio="implantes">
+        <img src="Implantes-Dentales-Que-son-y-para-que-sirven.jpg" alt="Implantes" class="columna-bg-img">
+        <div class="info-servicio-abajo">
+          <h3 class="titulo-servicio">IMPLANTES</h3>
+          <svg viewBox="0 0 24 24" class="icono-flecha"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </div>
+      </article>
+
+      <!-- Columna 5: Cirugía Odontológica -->
+      <article class="columna-servicio-pantalla" data-servicio="cirugia">
+        <img src="cirugia-dental.jpg" alt="Cirugía Odontológica" class="columna-bg-img">
+        <div class="info-servicio-abajo">
+          <h3 class="titulo-servicio">CIRUGÍA ODONTOLÓGICA</h3>
+          <svg viewBox="0 0 24 24" class="icono-flecha"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- VISTA 2: DETALLE EXTENDIDO CON IMAGEN REAL -->
+    <div class="vista-detalle-overlay oculto" id="vistaDetalle" hidden>
+     <div class="detalle-editorial-contenedor">
+      <div class="detalle-encabezado-barra">
+        <div>
+          <span class="badge-subtitulo">DENTAFLEX ESPECIALIDADES</span>
+          <h2 id="detalleTitulo">NOMBRE DEL SERVICIO</h2>
+        </div>
+        <button type="button" class="btn-secondary" id="btnVolver">&larr; REGRESAR A SERVICIOS</button>
+      </div>
+
+      <div class="detalle-cuerpo-grid">
+        <div class="bloque-imagen-izq">
+          <img id="detalleImagen" src="" alt="Detalle del servicio">
+        </div>
+
+        <div class="bloque-info-der">
+          <ul class="detalle-ficha-lista" id="detalleFicha">
+            <li><strong>Atención:</strong> Personalizada por especialista</li>
+            <li><strong>Comodidad:</strong> Protocolos modernos y sin dolor</li>
+            <li><strong>Sede:</strong> Av. Venezuela 1245, Breña - Lima</li>
+          </ul>
+
+          <p id="detalleDescripcion">Descripción del tratamiento.</p>
+
+          <div class="acciones-detalle">
+            <a href="pagina 6 citas.html" class="btn-agenda-nav">Agenda tu Cita</a>
+          </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+  </main>
+
+  <script>
+    const datosServicios = {
+      endodoncia: {
+        titulo: "ENDODONCIA",
+        desc: "Procedimiento centrado en salvar la pieza dental eliminando la pulpa afectada, limpiando y sellando los conductos radiculares con tecnología rotatoria para devolver la funcionalidad sin dolor.",
+        img: "endodoncia-odontologia-ucam-dental.webp"
+      },
+      rehabilitacion: {
+        titulo: "REHABILITACIÓN ORAL",
+        desc: "Diagnóstico y restauración integral de la estética y función masticatoria mediante prótesis dentales fijas o removibles, coronas de zirconio y carillas personalizadas.",
+        img: "rehabiltacion oral.jpg"
+      },
+      periodoncia: {
+        titulo: "PERIODONCIA",
+        desc: "Prevención, diagnóstico y tratamiento avanzado de las enfermedades que afectan las encías y los tejidos de soporte de los dientes, como la gingivitis y periodontitis.",
+        img: "periodoncia.jpg"
+      },
+      implantes: {
+        titulo: "IMPLANTES DENTALES",
+        desc: "Sustitución permanente de piezas dentales perdidas mediante implantes de titanio biocompatible de alta precisión que actúan como raíces naturales.",
+        img: "Implantes-Dentales-Que-son-y-para-que-sirven.jpg"
+      },
+      cirugia: {
+        titulo: "CIRUGÍA ODONTOLÓGICA",
+        desc: "Intervenciones quirúrgicas especializadas y mínimamente invasivas para la extracción de terceras molares (cordales) y correcciones complejas de la cavidad oral.",
+        img: "cirugia-dental.jpg"
+      }
+    };
+
+    const columnas = document.querySelectorAll('.columna-servicio-pantalla');
+    const gridServicios = document.getElementById('gridServicios');
+    const vistaDetalle = document.getElementById('vistaDetalle');
+    const btnVolver = document.getElementById('btnVolver');
+    const detalleTitulo = document.getElementById('detalleTitulo');
+    const detalleDescripcion = document.getElementById('detalleDescripcion');
+    const detalleImagen = document.getElementById('detalleImagen');
+
+    columnas.forEach(col => {
+      col.addEventListener('click', () => {
+        const key = col.getAttribute('data-servicio');
+        detalleTitulo.textContent = datosServicios[key].titulo;
+        detalleDescripcion.textContent = datosServicios[key].desc;
+        detalleImagen.src = datosServicios[key].img;
+        
+        gridServicios.classList.add('oculto');
+        vistaDetalle.hidden = false;
+        vistaDetalle.classList.remove('oculto');
+      });
+    });
+
+    btnVolver.addEventListener('click', () => {
+      vistaDetalle.classList.add('oculto');
+      vistaDetalle.hidden = true;
+      gridServicios.classList.remove('oculto');
+    });
+  </script>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        
+        <!-- COLUMNA 1: CONTACTO -->
+        <div class="footer-col">
+          <h3>DENTAFLEX Odontología</h3>
+          <p><strong>Horario:</strong> Lunes a Sábado de 9:00 a.m. a 8:00 p.m.</p>
+          <p><strong>Teléfono:</strong> +51 987 654 321</p>
+          <p><strong>Correo:</strong> contacto@dentaflex.pe</p>
+        </div>
+
+        <!-- COLUMNA 2: ENLACES RÁPIDOS -->
+        <div class="footer-col">
+          <h3>Enlaces Rápidos</h3>
+          <ul class="footer-links">
+            <li><a href="pagina 2 nosotros.html">Sobre Nosotros</a></li>
+            <li><a href="pagina 3 servicios.html">Nuestros Servicios</a></li>
+            <li><a href="pagina 4 consejos.html">Consejos Dentales</a></li>
+            <li><a href="pagina 5 preguntas.html">Preguntas Frecuentes</a></li>
+            <li><a href="pagina 6 citas.html">Agendar Cita</a></li>
+          </ul>
+        </div>
+
+        <!-- COLUMNA 3: UBICACIÓN CON GOOGLE MAPS -->
+        <div class="footer-col">
+          <h3>Ubicación en Breña</h3>
+          <p>Av. Venezuela 1245, Breña - Lima</p>
+          <div class="mapa-contenedor">
+            <iframe 
+              src="https://maps.google.com/maps?q=Av.%20Venezuela%201245,%20Bre%C3%B1a,%20Lima&t=&z=16&ie=UTF8&iwloc=&output=embed" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 DENTAFLEX - Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+  
+</body>
+</html>

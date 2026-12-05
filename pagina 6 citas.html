@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DENTAFLEX - Agenda tu Cita en Línea</title>
+  <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-container">
+      <a href="pagina 1 inicio.html" class="logo">
+        <img src="dentaflex_Mesa de trabajo 1.png" alt="Logo DENTAFLEX" class="logo-img">
+      </a>
+      <nav class="nav-menu">
+        <a href="pagina 1 inicio.html">Inicio</a>
+        <a href="pagina 2 nosotros.html">Nosotros</a>
+        <a href="pagina 3 servicios.html">Servicios</a>
+        <a href="pagina 4 consejos.html">Consejos</a>
+        <a href="pagina 5 preguntas.html">Preguntas Frecuentes</a>
+        <a href="pagina 6 citas.html" class="btn-agenda-nav active">Agenda tu Cita</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content citas-main-oscuro">
+    <section class="citas-seccion-oscura">
+      <div class="container">
+        <div class="citas-encabezado-oscuro">
+          <h2>Agenda tu Cita en Línea</h2>
+          <p>Completa tus datos y elige el horario de tu preferencia. Confirmaremos tu reserva por SMS o correo.</p>
+        </div>
+
+        <div class="citas-grid-2col">
+          <!-- COLUMNA IZQUIERDA: INFORMACIÓN DE LA CLÍNICA -->
+          <aside class="citas-info-col">
+            <h3>Información de la Clínica</h3>
+
+            <div class="citas-bloque-info">
+              <h4>Datos de Contacto</h4>
+              <p><strong>Dirección:</strong> Av. Venezuela 1245, Breña</p>
+              <p><strong>Teléfono:</strong> +51 987 654 321</p>
+              <p><strong>Horario:</strong> Lun - Sáb: 9:00 a.m. – 8:00 p.m.</p>
+            </div>
+
+            <div class="citas-bloque-info">
+              <h4>¿Qué incluye tu primera consulta?</h4>
+              <ul class="citas-lista-beneficios">
+                <li>Diagnóstico clínico integral</li>
+                <li>Plan de tratamiento personalizado</li>
+                <li>Presupuesto transparente sin compromiso</li>
+              </ul>
+            </div>
+
+            <div class="citas-foto-clinica">
+              <img src="informacion de clinica.jpg" alt="Consultorio de DENTAFLEX">
+            </div>
+          </aside>
+
+          <!-- COLUMNA DERECHA: FORMULARIO DE RESERVA -->
+          <div class="citas-form-col">
+
+            <form id="formCita" class="citas-form" action="#" method="post">
+              <div class="citas-campo">
+                <label for="nombreCompleto">Nombre Completo</label>
+                <input
+                  type="text"
+                  id="nombreCompleto"
+                  name="nombreCompleto"
+                  placeholder="Ej. Ariana Alama"
+                  required
+                >
+              </div>
+
+              <div class="citas-fila-2">
+                <div class="citas-campo">
+                  <label for="telefono">Teléfono / WhatsApp</label>
+                  <input
+                    type="tel"
+                    id="telefono"
+                    name="telefono"
+                    placeholder="987 654 321"
+                    required
+                  >
+                </div>
+
+                <div class="citas-campo">
+                  <label for="dni">DNI / Identificación</label>
+                  <input
+                    type="text"
+                    id="dni"
+                    name="dni"
+                    placeholder="Número de documento"
+                    required
+                  >
+                </div>
+              </div>
+
+              <div class="citas-campo">
+                <label for="correo">Correo Electrónico</label>
+                <input
+                  type="email"
+                  id="correo"
+                  name="correo"
+                  placeholder="correo@ejemplo.com"
+                  required
+                >
+              </div>
+
+              <div class="citas-fila-2">
+                <div class="citas-campo">
+                  <label for="fechaPreferida">Fecha Preferida</label>
+                  <input
+                    type="date"
+                    id="fechaPreferida"
+                    name="fechaPreferida"
+                    required
+                  >
+                </div>
+
+                <div class="citas-campo">
+                  <label for="turno">Turno</label>
+                  <select id="turno" name="turno" required>
+                    <option value="Mañana (9:00 a.m. - 1:00 p.m.)">Mañana (9:00 a.m. - 1:00 p.m.)</option>
+                    <option value="Tarde (1:00 p.m. - 5:00 p.m.)">Tarde (1:00 p.m. - 5:00 p.m.)</option>
+                    <option value="Noche (5:00 p.m. - 8:00 p.m.)">Noche (5:00 p.m. - 8:00 p.m.)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="citas-campo">
+                <label for="especialidad">Especialidad o Motivo de la Cita</label>
+                <select id="especialidad" name="especialidad" required>
+                  <option value="Evaluación General / Limpieza">Evaluación General / Limpieza</option>
+                  <option value="Endodoncia">Endodoncia</option>
+                  <option value="Rehabilitación Oral">Rehabilitación Oral</option>
+                  <option value="Periodoncia">Periodoncia</option>
+                  <option value="Implantes Dentales">Implantes Dentales</option>
+                  <option value="Cirugía Odontológica">Cirugía Odontológica</option>
+                </select>
+              </div>
+
+              <div class="citas-acciones">
+                <button type="submit" class="btn-agenda-nav citas-btn-submit">Confirmar Solicitud de Cita</button>
+              </div>
+
+              <p id="mensajeConfirmacionCita" class="citas-mensaje oculto" role="status"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>DENTAFLEX Odontología</h3>
+          <p><strong>Horario:</strong> Lunes a Sábado de 9:00 a.m. a 8:00 p.m.</p>
+          <p><strong>Teléfono:</strong> +51 987 654 321</p>
+          <p><strong>Correo:</strong> contacto@dentaflex.pe</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Enlaces Rápidos</h3>
+          <ul class="footer-links">
+            <li><a href="pagina 2 nosotros.html">Sobre Nosotros</a></li>
+            <li><a href="pagina 3 servicios.html">Nuestros Servicios</a></li>
+            <li><a href="pagina 4 consejos.html">Consejos Dentales</a></li>
+            <li><a href="pagina 5 preguntas.html">Preguntas Frecuentes</a></li>
+            <li><a href="pagina 6 citas.html">Agendar Cita</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Ubicación en Breña</h3>
+          <p>Av. Venezuela 1245, Breña - Lima</p>
+          <div class="mapa-contenedor">
+            <iframe
+              src="https://maps.google.com/maps?q=Av.%20Venezuela%201245,%20Bre%C3%B1a,%20Lima&t=&z=16&ie=UTF8&iwloc=&output=embed"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 DENTAFLEX - Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const formCita = document.getElementById("formCita");
+    const mensajeCita = document.getElementById("mensajeConfirmacionCita");
+
+    formCita.addEventListener("submit", function (e) {
+      e.preventDefault();
+      const nombre = document.getElementById("nombreCompleto").value.trim();
+      const especialidad = document.getElementById("especialidad").value;
+      const fecha = document.getElementById("fechaPreferida").value;
+      const turno = document.getElementById("turno").value;
+
+      mensajeCita.textContent = `Solicitud registrada para ${nombre} (${especialidad}) el ${fecha} en el turno ${turno}. Te contactaremos pronto para confirmar.`;
+      mensajeCita.classList.remove("oculto");
+    });
+  </script>
+
+</body>
+</html>

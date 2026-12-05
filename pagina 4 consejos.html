@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DENTAFLEX - Consejos y Blog Dental</title>
+  <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-container">
+      <a href="pagina 1 inicio.html" class="logo">
+        <img src="dentaflex_Mesa de trabajo 1.png" alt="Logo DENTAFLEX" class="logo-img">
+      </a>
+      <nav class="nav-menu">
+        <a href="pagina 1 inicio.html">Inicio</a>
+        <a href="pagina 2 nosotros.html">Nosotros</a>
+        <a href="pagina 3 servicios.html">Servicios</a>
+        <a href="pagina 4 consejos.html" class="active">Consejos</a>
+        <a href="pagina 5 preguntas.html">Preguntas Frecuentes</a>
+        <a href="pagina 6 citas.html" class="btn-agenda-nav">Agenda tu Cita</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content container">
+
+    <!-- VISTA 1: CUADRÍCULA DE CONSEJOS -->
+    <div id="vistaListaConsejos">
+      <div class="titulo-seccion">
+        <h2>Consejos para tu Salud Bucal</h2>
+        <p>Hábitos diarios y guías de nuestro blog dental para mantener una sonrisa sana. Haz clic en cualquier tarjeta para leer el artículo completo.</p>
+      </div>
+
+      <div class="grid-consejos">
+        <article class="card-consejo card-consejo-clickable" data-consejo="cepillado">
+          <img src="como-cepillarse-los-dientes-correctamente.jpg" alt="Cepillado dental" class="consejo-img">
+          <div class="consejo-cuerpo">
+            <span class="badge-blog">BLOG DENTAL</span>
+            <h3>1. Cepillado correcto 3 veces al día</h3>
+            <p>Utiliza un cepillo de cerdas suaves durante al menos 2 minutos después de cada comida, sin aplicar demasiada fuerza para proteger el esmalte y las encías.</p>
+          </div>
+          <div class="consejo-pie">
+            <span class="leer-mas-link">Leer artículo completo &rarr;</span>
+            <span class="consejo-fecha">03/12/2026</span>
+          </div>
+        </article>
+
+        <article class="card-consejo card-consejo-clickable" data-consejo="hilo">
+          <img src="enjuague bucal.webp" alt="Hilo dental y cuidado bucal" class="consejo-img">
+          <div class="consejo-cuerpo">
+            <span class="badge-blog">PREVENCIÓN</span>
+            <h3>2. Uso diario de hilo dental</h3>
+            <p>El cepillo no alcanza el 40% de la superficie dental. Pasa el hilo dental antes de dormir para eliminar restos de alimentos y placa entre los dientes.</p>
+          </div>
+          <div class="consejo-pie">
+            <span class="leer-mas-link">Leer artículo completo &rarr;</span>
+            <span class="consejo-fecha">03/12/2026</span>
+          </div>
+        </article>
+
+        <article class="card-consejo card-consejo-clickable" data-consejo="azucares">
+          <img src="Conoce-por-que-es-importante-mantener-una-alimentacion-saludable.webp" alt="Hábitos saludables" class="consejo-img">
+          <div class="consejo-cuerpo">
+            <span class="badge-blog">HÁBITOS</span>
+            <h3>3. Reduce el consumo de azúcares</h3>
+            <p>Las bebidas gaseosas y dulces favorecen la aparición de caries y erosión ácida. Enjuaga tu boca con agua después de consumirlos.</p>
+          </div>
+          <div class="consejo-pie">
+            <span class="leer-mas-link">Leer artículo completo &rarr;</span>
+            <span class="consejo-fecha">03/12/2026</span>
+          </div>
+        </article>
+
+        <article class="card-consejo card-consejo-clickable" data-consejo="revision">
+          <img src="visitas al dentista.jpg" alt="Revisión odontológica" class="consejo-img">
+          <div class="consejo-cuerpo">
+            <span class="badge-blog">CLÍNICA</span>
+            <h3>4. Visita al odontólogo cada 6 meses</h3>
+            <p>Una profilaxis y revisión preventiva semestral permite detectar cualquier problema a tiempo antes de que cause dolor o requiera tratamientos mayores.</p>
+          </div>
+          <div class="consejo-pie">
+            <span class="leer-mas-link">Leer artículo completo &rarr;</span>
+            <span class="consejo-fecha">03/12/2026</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="frase-inspiradora">
+        "Una sonrisa sana es el reflejo de un cuerpo cuidado y una mente tranquila."
+      </div>
+    </div>
+
+    <!-- VISTA 2: ARTÍCULO DE BLOG (3 COLUMNAS) -->
+    <div id="vistaArticuloBlog" class="oculto">
+      <div class="blog-topbar">
+        <button type="button" class="btn-secondary" id="btnVolverConsejos">&larr; Volver a Consejos</button>
+        <span class="badge-blog" id="articuloCategoria">BLOG DENTAL</span>
+      </div>
+
+      <div class="blog-layout-3col">
+        <aside class="blog-sidebar-left">
+          <div class="sidebar-box">
+            <h4>Tabla de contenido</h4>
+            <ul class="toc-lista" id="tablaContenido"></ul>
+          </div>
+        </aside>
+
+        <article class="blog-articulo-contenido">
+          <h2 id="articuloTitulo">Título del consejo</h2>
+          <img id="articuloImagen" src="" alt="Imagen del artículo" class="articulo-portada-img">
+          <p id="articuloIntro" class="articulo-intro"></p>
+          <div id="articuloSecciones"></div>
+        </article>
+
+        <aside class="blog-sidebar-right">
+          <div class="sidebar-box">
+            <h4>Artículos relacionados</h4>
+            <div class="relacionados-lista" id="articulosRelacionadosDerecha"></div>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>DENTAFLEX Odontología</h3>
+          <p><strong>Horario:</strong> Lunes a Sábado de 9:00 a.m. a 8:00 p.m.</p>
+          <p><strong>Teléfono:</strong> +51 987 654 321</p>
+          <p><strong>Correo:</strong> contacto@dentaflex.pe</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Enlaces Rápidos</h3>
+          <ul class="footer-links">
+            <li><a href="pagina 2 nosotros.html">Sobre Nosotros</a></li>
+            <li><a href="pagina 3 servicios.html">Nuestros Servicios</a></li>
+            <li><a href="pagina 4 consejos.html">Consejos Dentales</a></li>
+            <li><a href="pagina 5 preguntas.html">Preguntas Frecuentes</a></li>
+            <li><a href="pagina 6 citas.html">Agendar Cita</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Ubicación en Breña</h3>
+          <p>Av. Venezuela 1245, Breña - Lima</p>
+          <div class="mapa-contenedor">
+            <iframe
+              src="https://maps.google.com/maps?q=Av.%20Venezuela%201245,%20Bre%C3%B1a,%20Lima&t=&z=16&ie=UTF8&iwloc=&output=embed"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 DENTAFLEX - Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const consejosData = {
+      cepillado: {
+        categoria: "BLOG DENTAL",
+        titulo: "1. Cepillado correcto 3 veces al día",
+        imagen: "como-cepillarse-los-dientes-correctamente.jpg",
+        intro: "El cepillado diario es la base de la prevención odontológica. Realizarlo con la técnica y frecuencia adecuadas protege el esmalte dental y mantiene las encías libres de inflamación.",
+        secciones: [
+          {
+            id: "sec-tecnica",
+            subtitulo: "Técnica suave en ángulo de 45°",
+            texto: "Inclina las cerdas suaves hacia la línea de la encía y haz movimientos cortos y delicados. Evita frotar con fuerza horizontal, ya que puede desgastar el esmalte y retraer las encías."
+          },
+          {
+            id: "sec-tiempo",
+            subtitulo: "Duración y limpieza de la lengua",
+            texto: "Dedica al menos 2 minutos en cada cepillado, dividiendo la boca en cuadrantes. No olvides cepillar suavemente la lengua para reducir las bacterias que causan mal aliento."
+          }
+        ]
+      },
+      hilo: {
+        categoria: "PREVENCIÓN",
+        titulo: "2. Uso diario de hilo dental",
+        imagen: "enjuague bucal.webp",
+        intro: "Aunque te cepilles bien, las cerdas del cepillo no llegan a los espacios estrechos entre diente y diente donde se acumulan restos de comida y biopelícula.",
+        secciones: [
+          {
+            id: "sec-paso",
+            subtitulo: "Cómo pasar el hilo sin lastimar la encía",
+            texto: "Toma unos 40 cm de hilo dental, enróllalo en tus dedos medios y guíalo con suavidad entre los dientes. Forma una 'C' alrededor de cada pieza y deslízalo ligeramente bajo el borde de la encía."
+          },
+          {
+            id: "sec-frecuencia",
+            subtitulo: "El mejor momento del día",
+            texto: "Utilízalo preferiblemente por la noche antes del último cepillado, así permites que el flúor de la pasta dental actúe mejor en todas las superficies."
+          }
+        ]
+      },
+      azucares: {
+        categoria: "HÁBITOS",
+        titulo: "3. Reduce el consumo de azúcares",
+        imagen: "Conoce-por-que-es-importante-mantener-una-alimentacion-saludable.webp",
+        intro: "Las bacterias de la placa bacteriana se alimentan de los azúcares libres y producen ácidos que debilitan el esmalte dental con el paso del día.",
+        secciones: [
+          {
+            id: "sec-frecuencia-azucar",
+            subtitulo: "No es solo cantidad, también frecuencia",
+            texto: "Picotear dulces o tomar bebidas azucaradas a sorbos durante horas mantiene el pH ácido en la boca por más tiempo. Es preferible concentrarlos en momentos puntuales y acompañar con agua."
+          },
+          {
+            id: "sec-alternativas",
+            subtitulo: "Alternativas saludables para tu sonrisa",
+            texto: "Prioriza agua natural, frutas frescas, frutos secos y alimentos ricos en calcio y fibra que estimulan la salivación y ayudan a neutralizar los ácidos de forma natural."
+          }
+        ]
+      },
+      revision: {
+        categoria: "CLÍNICA",
+        titulo: "4. Visita al odontólogo cada 6 meses",
+        imagen: "visitas al dentista.jpg",
+        intro: "Muchas afecciones bucales como la caries incipiente o la gingivitis no causan dolor al inicio. Un control semestral en DENTAFLEX permite prevenir a tiempo.",
+        secciones: [
+          {
+            id: "sec-profilaxis",
+            subtitulo: "Limpieza profesional y diagnóstico",
+            texto: "En tu cita de control evaluamos el estado de tus dientes, encías y restauraciones, además de realizar una limpieza profesional que remueve el sarro endurecido."
+          },
+          {
+            id: "sec-plan",
+            subtitulo: "Acompañamiento personalizado",
+            texto: "Cada sonrisa es distinta: te orientamos sobre el cuidado más adecuado según tu caso, ya sea mantenimiento preventivo, ortodoncia o rehabilitación."
+          }
+        ]
+      }
+    };
+
+    const vistaLista = document.getElementById("vistaListaConsejos");
+    const vistaArticulo = document.getElementById("vistaArticuloBlog");
+    const btnVolver = document.getElementById("btnVolverConsejos");
+    const tarjetas = document.querySelectorAll(".card-consejo-clickable");
+
+    function abrirArticulo(key) {
+      const data = consejosData[key];
+      if (!data) return;
+
+      document.getElementById("articuloCategoria").textContent = data.categoria;
+      document.getElementById("articuloTitulo").textContent = data.titulo;
+      const imgPortada = document.getElementById("articuloImagen");
+      imgPortada.src = data.imagen;
+      imgPortada.alt = data.titulo;
+      document.getElementById("articuloIntro").textContent = data.intro;
+
+      const tocLista = document.getElementById("tablaContenido");
+      tocLista.innerHTML = "";
+      data.secciones.forEach((sec, index) => {
+        const li = document.createElement("li");
+        const a = document.createElement("a");
+        a.href = "#" + sec.id;
+        a.textContent = `${index + 1}. ${sec.subtitulo}`;
+        tocLista.appendChild(li).appendChild(a);
+      });
+
+      const contSecciones = document.getElementById("articuloSecciones");
+      contSecciones.innerHTML = "";
+      data.secciones.forEach(sec => {
+        const div = document.createElement("div");
+        div.className = "articulo-bloque-sec";
+        div.id = sec.id;
+        div.innerHTML = `<h3>${sec.subtitulo}</h3><p>${sec.texto}</p>`;
+        contSecciones.appendChild(div);
+      });
+
+      const relCont = document.getElementById("articulosRelacionadosDerecha");
+      relCont.innerHTML = "";
+      Object.keys(consejosData)
+        .filter(k => k !== key)
+        .slice(0, 3)
+        .forEach(relKey => {
+          const rel = consejosData[relKey];
+          const item = document.createElement("div");
+          item.className = "relacionado-item";
+          item.innerHTML = `
+            <img src="${rel.imagen}" alt="${rel.titulo}">
+            <span>${rel.titulo}</span>
+          `;
+          item.addEventListener("click", () => abrirArticulo(relKey));
+          relCont.appendChild(item);
+        });
+
+      vistaLista.classList.add("oculto");
+      vistaArticulo.classList.remove("oculto");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    tarjetas.forEach(card => {
+      card.addEventListener("click", () => {
+        abrirArticulo(card.getAttribute("data-consejo"));
+      });
+    });
+
+    btnVolver.addEventListener("click", () => {
+      vistaArticulo.classList.add("oculto");
+      vistaLista.classList.remove("oculto");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>
+
+</body>
+</html>
